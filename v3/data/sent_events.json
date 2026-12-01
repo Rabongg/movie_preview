@@ -87,6 +87,14 @@
       "date": "2026.11.16 ~ 2026.12.01",
       "event_type": "시사회",
       "sent_at": "2026-12-01T03:09:43"
+    },
+    {
+      "id": "8d3a67f1cc71355dc4a045c236afde9c",
+      "title": "<완벽한 집> 스페셜 GV",
+      "theater": "LotteCinema",
+      "date": "2026.12.05",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-01T22:32:55"
     }
   ]
 }
