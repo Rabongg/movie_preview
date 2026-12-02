@@ -95,6 +95,62 @@
       "date": "2026.12.05",
       "event_type": "무대인사",
       "sent_at": "2026-12-01T22:32:55"
+    },
+    {
+      "id": "748f2d262b543ef256b630f5de3a157b",
+      "title": "<완벽한 집> 개봉2주차 무대인사",
+      "theater": "Megabox",
+      "date": "2026.12.06 ~ 2026.12.06",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "bb5ef71e08e777df213fd798dec97a16",
+      "title": "<내일의 민재> 개봉주 무대인사",
+      "theater": "Megabox",
+      "date": "2026.12.06 ~ 2026.12.06",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "2a72224332766a42f2907af9a7b9a5ac",
+      "title": "<유 캔 씨 에브리씽> 프리미어 상영회",
+      "theater": "LotteCinema",
+      "date": "2026.12.05",
+      "event_type": "정보전달형(공지)",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "4b226326acbfcc335696543adf23538b",
+      "title": "<완벽한 초대> 포스터 6종 증정 상영회",
+      "theater": "LotteCinema",
+      "date": "2026.12.06",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "ef65045b22a6f33edc3d7ac4248dcffe",
+      "title": "<완벽한 집> 2주차 주말 무대인사",
+      "theater": "LotteCinema",
+      "date": "2026.12.06",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "188f73c5eb14f35a415aadd1853ce527",
+      "title": "<헝거게임 50번째 추첨의 날> 플라워 포스터 증정 상영회",
+      "theater": "LotteCinema",
+      "date": "2026.12.05 ~ 2026.12.07",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
+    },
+    {
+      "id": "71b215c8d82c1d1186e1919e9867fa66",
+      "title": "<고래의 바다> 경기인디시네마관 GV",
+      "theater": "LotteCinema",
+      "date": "2026.12.11",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-03T04:35:59"
     }
   ]
 }
