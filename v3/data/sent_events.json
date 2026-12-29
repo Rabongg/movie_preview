@@ -407,6 +407,30 @@
       "date": "2027.01.09 ~ 2027.01.10",
       "event_type": "무대인사",
       "sent_at": "2026-12-29T14:31:58"
+    },
+    {
+      "id": "2ead2e17c918e257d7134a9938edf4ce",
+      "title": "<와일드우드> 2차 프리미어 상영회",
+      "theater": "LotteCinema",
+      "date": "2027.01.01 ~ 2027.01.03",
+      "event_type": "정보전달형(공지)",
+      "sent_at": "2026-12-29T23:32:09"
+    },
+    {
+      "id": "7919c0ea4b59c62b941f2de34cbcbe8b",
+      "title": "<파더랜드>마그넷 컬렉션 굿즈패키지",
+      "theater": "LotteCinema",
+      "date": "2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-29T23:32:09"
+    },
+    {
+      "id": "ceeee566404622c0413179d3185d5ceb",
+      "title": "<정가네> 입'소문'GV 1탄 - 박찬욱편",
+      "theater": "LotteCinema",
+      "date": "2027.01.08",
+      "event_type": "무대인사",
+      "sent_at": "2026-12-29T23:32:09"
     }
   ]
 }
