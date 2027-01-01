@@ -1,436 +1,12 @@
 {
   "sent": [
     {
-      "id": "015d028a800b05da03816caa37919be0",
-      "title": "<카구라바치> 프리미어 상영회 무대인사",
-      "theater": "Megabox",
-      "date": "2026.12.06 ~ 2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "6ee1794ceb0aac3cfc666ec30545546a",
-      "title": "<내일의 민재> 개봉 기념 무대인사",
-      "theater": "Megabox",
-      "date": "2026.12.02 ~ 2026.12.02",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "2646f3715cca721ff840beec6cfb83bf",
-      "title": "<극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스> 코스튬 무대인사",
-      "theater": "Megabox",
-      "date": "2026.11.28 ~ 2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "543c7c3b723d63bab75bb4c3818247b5",
-      "title": "12월 독립예술영화 GV",
-      "theater": "LotteCinema",
-      "date": "2026.12.12 ~ 2026.12.15",
-      "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "90f317bf89e16feb57660dec1a261ac1",
-      "title": "<슬픈 열대> 굿즈 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.05",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "fdc68efe613357df8a2f19505fd84211",
-      "title": "<내일의 민재> 개봉주 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "ef13f541b4a9802187efff39a767167e",
-      "title": "<라라랜드> 2027 일력 굿즈패키지 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "84987e8fbcfb955af9e8cf71f5c1b2a0",
-      "title": "<완벽한 초대> 사파리스팟 티셔츠 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.05",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "68f55bae5bef3b43d262ec360cfcd814",
-      "title": "<내일의 민재> GV",
-      "theater": "LotteCinema",
-      "date": "2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "b4feabfe79206888fe3fa686dc6db2df",
-      "title": "<극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스> 더빙 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.11.29 ~ 2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "50fedd46e8e7910de1faabd1ae8f268c",
-      "title": "<미션산타> 더빙 회원시사회",
-      "theater": "LotteCinema",
-      "date": "2026.11.16 ~ 2026.12.01",
-      "event_type": "시사회",
-      "sent_at": "2026-12-01T03:09:43"
-    },
-    {
-      "id": "8d3a67f1cc71355dc4a045c236afde9c",
-      "title": "<완벽한 집> 스페셜 GV",
-      "theater": "LotteCinema",
-      "date": "2026.12.05",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-01T22:32:55"
-    },
-    {
-      "id": "748f2d262b543ef256b630f5de3a157b",
-      "title": "<완벽한 집> 개봉2주차 무대인사",
-      "theater": "Megabox",
-      "date": "2026.12.06 ~ 2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "bb5ef71e08e777df213fd798dec97a16",
-      "title": "<내일의 민재> 개봉주 무대인사",
-      "theater": "Megabox",
-      "date": "2026.12.06 ~ 2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "2a72224332766a42f2907af9a7b9a5ac",
-      "title": "<유 캔 씨 에브리씽> 프리미어 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.05",
-      "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "4b226326acbfcc335696543adf23538b",
-      "title": "<완벽한 초대> 포스터 6종 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "ef65045b22a6f33edc3d7ac4248dcffe",
-      "title": "<완벽한 집> 2주차 주말 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.06",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "188f73c5eb14f35a415aadd1853ce527",
-      "title": "<헝거게임 50번째 추첨의 날> 플라워 포스터 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.05 ~ 2026.12.07",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "71b215c8d82c1d1186e1919e9867fa66",
-      "title": "<고래의 바다> 경기인디시네마관 GV",
-      "theater": "LotteCinema",
-      "date": "2026.12.11",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T04:35:59"
-    },
-    {
-      "id": "09ddfeb93a5ae6176dde92521e5509cd",
-      "title": "<크리스마스에 기적을 만날 확률> 스페셜상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.12 ~ 2026.12.13",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-03T15:05:26"
-    },
-    {
-      "id": "158b87e245344e94dc6e651fc6ea46a8",
-      "title": "<폭설> 4주차 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.12",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-08T03:15:56"
-    },
-    {
-      "id": "3e1f9bac1bee94f627e26f4356347c1c",
-      "title": "<노인을 위한 나라는 없다> CINE Archive",
-      "theater": "LotteCinema",
-      "date": "2026.12.13",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-09T17:57:58"
-    },
-    {
-      "id": "93891d5540a10c3681f5dbcee7cd6a8b",
-      "title": "<완벽한 집> 3주차 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.13",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-09T17:57:58"
-    },
-    {
-      "id": "01b791453e29052e201337e86d655543",
-      "title": "<열정> 씨네토크_경기인디시네마관",
-      "theater": "LotteCinema",
-      "date": "2026.12.19",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-09T17:57:58"
-    },
-    {
-      "id": "38721088025ef102c6e293d49c42f24b",
-      "title": "<정가네> 회원시사회",
-      "theater": "LotteCinema",
-      "date": "2026.12.09 ~ 2027.01.06",
-      "event_type": "시사회",
-      "sent_at": "2026-12-09T17:57:58"
-    },
-    {
-      "id": "f33b2f8173b32c2eab6149cbe3c0e418",
-      "title": "<완벽한 집> 개봉3주차 무대인사",
-      "theater": "Megabox",
-      "date": "2026.12.13 ~ 2026.12.13",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-10T21:26:02"
-    },
-    {
-      "id": "4d56e6be7bb2ef7a9b62c1294aa0a51e",
-      "title": "<젠플루언서> 메가박스 회원시사",
-      "theater": "Megabox",
-      "date": "2026.12.10 ~ 2026.12.23",
-      "event_type": "시사회",
-      "sent_at": "2026-12-10T21:26:02"
-    },
-    {
-      "id": "c89fab5c78623d9a23dcbc7ad546f55e",
-      "title": "<크리스마스에 기적을 만날 확률> 2차 스페셜 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.17 ~ 2026.12.22",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-14T20:59:03"
-    },
-    {
-      "id": "b622475946c12fd9be89b9d691be9f75",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다>  GV",
-      "theater": "LotteCinema",
-      "date": "2026.12.23",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-14T20:59:03"
-    },
-    {
-      "id": "7d56afe9f7c5d228abef3b39d44ff26b",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다> 그립톡 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.24",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-16T02:58:21"
-    },
-    {
-      "id": "dfb03530a88872482c2ebcf0e153f382",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다> 개봉주 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.30 ~ 2027.01.02",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-16T02:58:21"
-    },
-    {
-      "id": "6052b0c749773e3c2f70a93ada18fffa",
-      "title": "<와일드우드> 자막 회원시사회",
-      "theater": "LotteCinema",
-      "date": "2026.12.16 ~ 2026.12.22",
-      "event_type": "시사회",
-      "sent_at": "2026-12-16T19:51:33"
-    },
-    {
-      "id": "0e43e15a0113dfb3aa643367baedaaa8",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다> 군번줄 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.28",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-16T19:51:33"
-    },
-    {
-      "id": "27796fcb40cb6937228ba3b302486874",
-      "title": "<앵그리버드 3: 버드 아일랜드를 지켜라!> 키캡 키링 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.26 ~ 2026.12.27",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "a16b74477c8258fd56f51481a43d3979",
-      "title": "<앵그리버드 3: 버드 아일랜드를 지켜라!> 더빙 코스튬 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.26 ~ 2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "172a1648492787242d43e8a232499cff",
-      "title": "<뽀로로 극장판 하늘도시 대모험＞프리미어 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.25 ~ 2026.12.27",
-      "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "ad5b2316405ad2bafc853de79abb256f",
-      "title": "<실연당한 사람들을 위한 일곱 시 조찬모임> 프리미어 상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.24 ~ 2026.12.25",
-      "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "34c4eed5f2e7ace129032a2be1eb9549",
-      "title": "<정가네> 새해 첫 입'소'문 무대인사",
-      "theater": "LotteCinema",
-      "date": "2027.01.02 ~ 2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "813d35f4aec0725161959634e8506796",
-      "title": "<정가네> 개봉주 무대인사",
-      "theater": "LotteCinema",
-      "date": "2027.01.13 ~ 2027.01.17",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "eb5c79b0414c15c9bd6cd8cf70fe4e3e",
-      "title": "<고딩형사> 회원시사회",
-      "theater": "LotteCinema",
-      "date": "2026.12.22 ~ 2026.12.29",
-      "event_type": "시사회",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "a73ddc1f987cf0740a35af7759bb2f73",
-      "title": "<고딩형사> 무대인사",
-      "theater": "LotteCinema",
-      "date": "2027.01.01 ~ 2027.01.17",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "fb0bbee6671fdc5dd722cf8fa07f941a",
-      "title": "<극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스> 더빙 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.26 ~ 2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "40afba51491bf5541ef37eba4d5e655e",
-      "title": "<와일드우드> 더빙 캐스트 무대인사",
-      "theater": "LotteCinema",
-      "date": "2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "544786e6908352bab6ac7b7e2ffa4bc8",
-      "title": "<실연당한 사람들을 위한 일곱 시 조찬모임> 개봉주 무대인사",
-      "theater": "LotteCinema",
-      "date": "2026.12.30 ~ 2027.01.02",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-23T22:04:52"
-    },
-    {
-      "id": "1b702d1efe9efc52bd5a5a65753edc39",
-      "title": "<크리스마스에 기적을 만날 확률> 3차 스페셜상영회",
-      "theater": "LotteCinema",
-      "date": "2026.12.28 ~ 2026.12.29",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-24T13:33:15"
-    },
-    {
-      "id": "d9eaea00fc3df8c6bb5612a995a5da5d",
-      "title": "<와일드우드> 프리미어 상영회",
-      "theater": "LotteCinema",
-      "date": "2027.01.01 ~ 2027.01.02",
-      "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-24T22:12:49"
-    },
-    {
-      "id": "8d89368845123adc890aa8c1def61699",
-      "title": "<앵그리버드 3: 버드 아일랜드를 지켜라!> 키링 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-28T13:17:00"
-    },
-    {
-      "id": "46fd58bec78e598981bff326e9ff1582",
-      "title": "<뽀로로 극장판 하늘도시 대모험> 개봉 1,2주차 무대인사",
-      "theater": "LotteCinema",
-      "date": "2027.01.01 ~ 2027.01.10",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-28T13:17:00"
-    },
-    {
-      "id": "3cefa55729f012d88ef0388430cc3f2c",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다> 연간 캘린더 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2027.01.05",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-29T14:31:58"
-    },
-    {
-      "id": "4c25aa02512ef06069a0af7c80c848e8",
-      "title": "<신병 더 무비: 군병원에 귀신이 산다> 새해 덕담카드 증정 상영회",
-      "theater": "LotteCinema",
-      "date": "2027.01.07",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-29T14:31:58"
-    },
-    {
-      "id": "e14d34e8e8f56e96a39095772ee48aa8",
-      "title": "<모두의 행복을 위해> 굿즈상영회",
+      "id": "3a55d58ac564ef27ca58adddddbe60aa",
+      "title": "<정가네> 프리미어 상영회",
       "theater": "LotteCinema",
       "date": "2027.01.09 ~ 2027.01.10",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-29T14:31:58"
-    },
-    {
-      "id": "2ead2e17c918e257d7134a9938edf4ce",
-      "title": "<와일드우드> 2차 프리미어 상영회",
-      "theater": "LotteCinema",
-      "date": "2027.01.01 ~ 2027.01.03",
       "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-29T23:32:09"
-    },
-    {
-      "id": "7919c0ea4b59c62b941f2de34cbcbe8b",
-      "title": "<파더랜드>마그넷 컬렉션 굿즈패키지",
-      "theater": "LotteCinema",
-      "date": "2027.01.03",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-29T23:32:09"
-    },
-    {
-      "id": "ceeee566404622c0413179d3185d5ceb",
-      "title": "<정가네> 입'소문'GV 1탄 - 박찬욱편",
-      "theater": "LotteCinema",
-      "date": "2027.01.08",
-      "event_type": "무대인사",
-      "sent_at": "2026-12-29T23:32:09"
+      "sent_at": "2027-01-01T13:54:09"
     },
     {
       "id": "43cc60eb2ee7234f3415c774dcd99178",
@@ -438,15 +14,15 @@
       "theater": "LotteCinema",
       "date": "2027.01.01 ~ 2027.01.02",
       "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-30T13:30:03"
+      "sent_at": "2027-01-01T13:54:09"
     },
     {
-      "id": "3a55d58ac564ef27ca58adddddbe60aa",
-      "title": "<정가네> 프리미어 상영회",
+      "id": "2ead2e17c918e257d7134a9938edf4ce",
+      "title": "<와일드우드> 2차 프리미어 상영회",
       "theater": "LotteCinema",
-      "date": "2027.01.09 ~ 2027.01.10",
+      "date": "2027.01.01 ~ 2027.01.03",
       "event_type": "정보전달형(공지)",
-      "sent_at": "2026-12-30T22:39:25"
+      "sent_at": "2027-01-01T13:54:09"
     },
     {
       "id": "25f259927c5a41579d9733f49d337606",
@@ -454,7 +30,135 @@
       "theater": "LotteCinema",
       "date": "2027.01.05",
       "event_type": "무대인사",
-      "sent_at": "2026-12-30T22:39:25"
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "7919c0ea4b59c62b941f2de34cbcbe8b",
+      "title": "<파더랜드>마그넷 컬렉션 굿즈패키지",
+      "theater": "LotteCinema",
+      "date": "2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "3cefa55729f012d88ef0388430cc3f2c",
+      "title": "<신병 더 무비: 군병원에 귀신이 산다> 연간 캘린더 증정 상영회",
+      "theater": "LotteCinema",
+      "date": "2027.01.05",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "4c25aa02512ef06069a0af7c80c848e8",
+      "title": "<신병 더 무비: 군병원에 귀신이 산다> 새해 덕담카드 증정 상영회",
+      "theater": "LotteCinema",
+      "date": "2027.01.07",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "ceeee566404622c0413179d3185d5ceb",
+      "title": "<정가네> 입'소문'GV 1탄 - 박찬욱편",
+      "theater": "LotteCinema",
+      "date": "2027.01.08",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "e14d34e8e8f56e96a39095772ee48aa8",
+      "title": "<모두의 행복을 위해> 굿즈상영회",
+      "theater": "LotteCinema",
+      "date": "2027.01.09 ~ 2027.01.10",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "8d89368845123adc890aa8c1def61699",
+      "title": "<앵그리버드 3: 버드 아일랜드를 지켜라!> 키링 증정 상영회",
+      "theater": "LotteCinema",
+      "date": "2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "46fd58bec78e598981bff326e9ff1582",
+      "title": "<뽀로로 극장판 하늘도시 대모험> 개봉 1,2주차 무대인사",
+      "theater": "LotteCinema",
+      "date": "2027.01.01 ~ 2027.01.10",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "a16b74477c8258fd56f51481a43d3979",
+      "title": "<앵그리버드 3: 버드 아일랜드를 지켜라!> 더빙 코스튬 무대인사",
+      "theater": "LotteCinema",
+      "date": "2026.12.26 ~ 2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "34c4eed5f2e7ace129032a2be1eb9549",
+      "title": "<정가네> 새해 첫 입'소'문 무대인사",
+      "theater": "LotteCinema",
+      "date": "2027.01.02 ~ 2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "813d35f4aec0725161959634e8506796",
+      "title": "<정가네> 개봉주 무대인사",
+      "theater": "LotteCinema",
+      "date": "2027.01.13 ~ 2027.01.17",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "a73ddc1f987cf0740a35af7759bb2f73",
+      "title": "<고딩형사> 무대인사",
+      "theater": "LotteCinema",
+      "date": "2027.01.01 ~ 2027.01.17",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "fb0bbee6671fdc5dd722cf8fa07f941a",
+      "title": "<극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스> 더빙 무대인사",
+      "theater": "LotteCinema",
+      "date": "2026.12.26 ~ 2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "40afba51491bf5541ef37eba4d5e655e",
+      "title": "<와일드우드> 더빙 캐스트 무대인사",
+      "theater": "LotteCinema",
+      "date": "2027.01.03",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "544786e6908352bab6ac7b7e2ffa4bc8",
+      "title": "<실연당한 사람들을 위한 일곱 시 조찬모임> 개봉주 무대인사",
+      "theater": "LotteCinema",
+      "date": "2026.12.30 ~ 2027.01.02",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "dfb03530a88872482c2ebcf0e153f382",
+      "title": "<신병 더 무비: 군병원에 귀신이 산다> 개봉주 무대인사",
+      "theater": "LotteCinema",
+      "date": "2026.12.30 ~ 2027.01.02",
+      "event_type": "무대인사",
+      "sent_at": "2027-01-01T13:54:09"
+    },
+    {
+      "id": "38721088025ef102c6e293d49c42f24b",
+      "title": "<정가네> 회원시사회",
+      "theater": "LotteCinema",
+      "date": "2026.12.09 ~ 2027.01.06",
+      "event_type": "시사회",
+      "sent_at": "2027-01-01T13:54:09"
     }
   ]
 }
